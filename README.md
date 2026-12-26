@@ -52,10 +52,6 @@ In Google Colab, put the dataset folder in *My Drive*. The first cell connects G
 
 The program knows only four disease markers. It is a course project and not a medical test.
 
-## Group members
-
-Ahmad Rahim, Toufeeq Qader, Abdul Hannan, Yasar Hameed, Muhammad Imran Anwari
-
 ## Data source
 
 All sequences come from the [National Center for Biotechnology Information (NCBI)](https://www.ncbi.nlm.nih.gov/gene/).
